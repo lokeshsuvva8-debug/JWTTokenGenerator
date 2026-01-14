@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "YmNA1dRxo10=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\lokes\\source\\repos\\JwtTokenGenerator\\JwtTokenGenerator\\JwtTokenGenerator.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\lokes\\.nuget\\packages\\microsoft.identitymodel.abstractions\\7.7.1\\microsoft.identitymodel.abstractions.7.7.1.nupkg.sha512",
+    "C:\\Users\\lokes\\.nuget\\packages\\microsoft.identitymodel.jsonwebtokens\\7.7.1\\microsoft.identitymodel.jsonwebtokens.7.7.1.nupkg.sha512",
+    "C:\\Users\\lokes\\.nuget\\packages\\microsoft.identitymodel.logging\\7.7.1\\microsoft.identitymodel.logging.7.7.1.nupkg.sha512",
+    "C:\\Users\\lokes\\.nuget\\packages\\microsoft.identitymodel.tokens\\7.7.1\\microsoft.identitymodel.tokens.7.7.1.nupkg.sha512",
+    "C:\\Users\\lokes\\.nuget\\packages\\system.identitymodel.tokens.jwt\\7.7.1\\system.identitymodel.tokens.jwt.7.7.1.nupkg.sha512"
+  ],
+  "logs": []
+}
